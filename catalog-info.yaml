@@ -1,0 +1,17 @@
+---
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: sad.asd
+  description: ads
+  tags:
+    - ansible
+    - playbook
+  annotations:
+    backstage.io/techdocs-ref: dir:.
+    github.com/project-slug: dsa/das
+spec:
+  type: playbook-project
+  system: sdsa
+  lifecycle: production
+  owner: user:default/local_admin
